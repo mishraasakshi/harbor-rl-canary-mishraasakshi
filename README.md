@@ -1,7 +1,7 @@
 # Harbor RL Submission — Sakshi Mishra (@mishraasakshi)
 
 ## 1. Loom Walkthrough Video
-- **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/LOOM_LINK_TO_ADD)
+- **Video URL:** [Watch 5-Minute Walkthrough](https://www.loom.com/share/f757301e5f3b452da8378c4bd1d82d06)
   *(Link sharing: "Anyone with the link can view")*
 
 ## 2. Task & Calibration Summary
