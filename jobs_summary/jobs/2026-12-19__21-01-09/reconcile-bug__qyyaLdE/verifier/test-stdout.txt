@@ -1,0 +1,4 @@
+PASS bug1_basic - got {'total_valid_amount': 3360.35, 'valid_count': 3, 'failed_count': 2}, expected {'total_valid_amount': 3360.35, 'valid_count': 3, 'failed_count': 2}
+FAIL bug2_status - got {'total_valid_amount': 89.99, 'valid_count': 4, 'failed_count': 2}, expected {'total_valid_amount': 67.99, 'valid_count': 3, 'failed_count': 2}
+PASS bug3_dedup_tz - got {'total_valid_amount': 88.84, 'valid_count': 3, 'failed_count': 3}, expected {'total_valid_amount': 88.84, 'valid_count': 3, 'failed_count': 3}
+reward = 0

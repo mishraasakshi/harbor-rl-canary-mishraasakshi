@@ -1,0 +1,125 @@
+{
+    "schema_version": 1,
+    "id": "0c5ad943-ccb9-4da4-b925-96b039b4ca10",
+    "task_name": "mishraasakshi/reconcile-bug",
+    "trial_name": "reconcile-bug__9Qi3JJD",
+    "trial_uri": "file:///Users/sakshimac/harbor-rl-canary-mishraasakshi/jobs/2026-12-19__21-09-58/reconcile-bug__9Qi3JJD",
+    "task_id": {
+        "path": "tasks/reconcile-bug"
+    },
+    "source": null,
+    "task_checksum": "45dee35bae85105569f21ff701cd5887f32ff0c188c4f8c884510a2c18262ca1",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/reconcile-bug",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "reconcile-bug__9Qi3JJD",
+        "trials_dir": "jobs/2026-12-19__21-09-58",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "9ab96ddd-0904-4b1a-aed2-1d8eba91e8e8",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-19T15:39:59.475755Z",
+    "finished_at": "2026-12-19T15:40:05.290687Z",
+    "environment_setup": {
+        "started_at": "2026-12-19T15:39:59.501996Z",
+        "finished_at": "2026-12-19T15:40:01.217625Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-19T15:40:01.217758Z",
+        "finished_at": "2026-12-19T15:40:01.217844Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-19T15:40:01.218006Z",
+        "finished_at": "2026-12-19T15:40:01.226394Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-19T15:40:01.467961Z",
+        "finished_at": "2026-12-19T15:40:02.029144Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

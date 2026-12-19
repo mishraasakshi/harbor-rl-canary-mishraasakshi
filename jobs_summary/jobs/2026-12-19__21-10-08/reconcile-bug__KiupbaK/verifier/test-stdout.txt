@@ -1,0 +1,13 @@
+PASS bug1_parsing
+    ok got={'total_valid_amount': 1445909.91, 'valid_count': 6, 'failed_count': 2} expected={'total_valid_amount': 1445909.91, 'valid_count': 6, 'failed_count': 2}
+    ok got={'total_valid_amount': 1717246.58, 'valid_count': 7, 'failed_count': 1} expected={'total_valid_amount': 1717246.58, 'valid_count': 7, 'failed_count': 1}
+    ok got={'total_valid_amount': 1748145.18, 'valid_count': 7, 'failed_count': 1} expected={'total_valid_amount': 1748145.18, 'valid_count': 7, 'failed_count': 1}
+PASS bug2_status
+    ok got={'total_valid_amount': 2000.17, 'valid_count': 3, 'failed_count': 2} expected={'total_valid_amount': 2000.17, 'valid_count': 3, 'failed_count': 2}
+    ok got={'total_valid_amount': 1446.71, 'valid_count': 3, 'failed_count': 2} expected={'total_valid_amount': 1446.71, 'valid_count': 3, 'failed_count': 2}
+    ok got={'total_valid_amount': 2010.13, 'valid_count': 3, 'failed_count': 2} expected={'total_valid_amount': 2010.13, 'valid_count': 3, 'failed_count': 2}
+PASS bug3_time_order
+    ok got={'total_valid_amount': 2119.86, 'valid_count': 4, 'failed_count': 3} expected={'total_valid_amount': 2119.86, 'valid_count': 4, 'failed_count': 3}
+    ok got={'total_valid_amount': 1632.6, 'valid_count': 4, 'failed_count': 3} expected={'total_valid_amount': 1632.6, 'valid_count': 4, 'failed_count': 3}
+    ok got={'total_valid_amount': 2685.84, 'valid_count': 4, 'failed_count': 3} expected={'total_valid_amount': 2685.84, 'valid_count': 4, 'failed_count': 3}
+seed = 7677317730732182190  dense reward = 1.0  binary = 1

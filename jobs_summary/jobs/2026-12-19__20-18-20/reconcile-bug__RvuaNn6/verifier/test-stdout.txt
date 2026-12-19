@@ -1,0 +1,4 @@
+FAIL bug1_basic - exit 2: usage: /app/reconcile.py <transactions.csv>
+FAIL bug2_status - exit 2: usage: /app/reconcile.py <transactions.csv>
+FAIL bug3_dedup_tz - exit 2: usage: /app/reconcile.py <transactions.csv>
+reward = 0

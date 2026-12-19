@@ -1,0 +1,13 @@
+FAIL bug1_parsing
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 1789395.92, 'valid_count': 6, 'failed_count': 2}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 1962815.09, 'valid_count': 7, 'failed_count': 2}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 2278889.39, 'valid_count': 6, 'failed_count': 2}
+FAIL bug2_status
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 1193.64, 'valid_count': 3, 'failed_count': 2}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 1097.21, 'valid_count': 3, 'failed_count': 2}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 2092.13, 'valid_count': 3, 'failed_count': 2}
+FAIL bug3_time_order
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 3274.69, 'valid_count': 4, 'failed_count': 3}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 1659.26, 'valid_count': 4, 'failed_count': 3}
+    WRONG got=exit 2: usage: /app/reconcile.py <transactions.csv> expected={'total_valid_amount': 2757.03, 'valid_count': 5, 'failed_count': 2}
+seed = 15214287585667253510  dense reward = 0  binary = 0

@@ -1,0 +1,33 @@
+{
+  "seed": 12411761342564453579,
+  "weights": {
+    "bug1_parsing": 0.3,
+    "bug2_status": 0.3,
+    "bug3_time_order": 0.4
+  },
+  "anti_cheat_triggered": false,
+  "checks": {
+    "bug1_parsing": false,
+    "bug2_status": false,
+    "bug3_time_order": false
+  },
+  "binary_reward": 0,
+  "dense_reward": 0,
+  "details": {
+    "bug1_parsing": [
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1798502.63, 'valid_count': 6, 'failed_count': 2}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1781650.33, 'valid_count': 5, 'failed_count': 2}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1779233.05, 'valid_count': 6, 'failed_count': 2}"
+    ],
+    "bug2_status": [
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1189.79, 'valid_count': 3, 'failed_count': 2}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1142.3, 'valid_count': 3, 'failed_count': 2}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 1502.34, 'valid_count': 3, 'failed_count': 2}"
+    ],
+    "bug3_time_order": [
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 682.95, 'valid_count': 3, 'failed_count': 4}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 3025.98, 'valid_count': 4, 'failed_count': 3}",
+      "WRONG got={'total_valid_amount': 100.0, 'valid_count': 1, 'failed_count': 0} expected={'total_valid_amount': 898.91, 'valid_count': 3, 'failed_count': 4}"
+    ]
+  }
+}

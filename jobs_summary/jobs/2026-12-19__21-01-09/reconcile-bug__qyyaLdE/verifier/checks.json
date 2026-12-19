@@ -1,0 +1,5 @@
+{
+  "bug1_basic": true,
+  "bug2_status": false,
+  "bug3_dedup_tz": true
+}
